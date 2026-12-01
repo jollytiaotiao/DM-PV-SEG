@@ -6,8 +6,8 @@
 - `1`: Photovoltaic Panel
 - `2`: Hotspot
 
-The dataset is partitioned into fixed splits of 779 training images, 167 validation images, and 168 test images. The complete image files, pixel-level annotation masks, and split index files will be publicly released in this repository after the peer review and publication process has been officially completed.
+The dataset is partitioned in a 7:1:2 ratio into 780 training images, 111 validation images, and 223 test images. The complete image files, pixel-level annotation masks, and split index files will be publicly released in this repository after the peer review and publication process has been officially completed.
 
-The corresponding segmentation and quantification codebase is maintained at: https://github.com/jollytiaotiao/PV-Segmentation
+The corresponding segmentation and quantification codebase will also be released in our companion repository upon publication: https://github.com/jollytiaotiao/PV-Segmentation
 
-This repository is currently reserved for dataset documentation, and the full dataset archive is temporarily unavailable in order to protect the unpublished work before the completion of the publication process.
+This repository is currently reserved for dataset information, and the dataset files are temporarily unavailable in order to protect the unpublished work before the completion of the publication process.
